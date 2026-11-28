@@ -1,0 +1,8 @@
+*.blend
+*.blend1
+prueba/
+audio/
+frames/
+*.log
+estado.txt
+/funeraria_low_cost_ep1.mp4
