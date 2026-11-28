@@ -3,3 +3,5 @@
 prueba/
 audio/
 frames/
+*.log
+estado.txt
