@@ -1,0 +1,65 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: leo,Inter ExtraBold,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,7,4,2,60,60,560,1
+Style: narr,DejaVu Serif,78,&H0060D8FF,&H0060D8FF,&H00101010,&H96000000,-1,-1,0,0,100,100,0,0,1,6,4,2,60,60,560,1
+Style: tag,Inter ExtraBold,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,2,0,3,10,0,8,60,60,190,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.85,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}HOY ENTERRÉ AL
+Dialogue: 0,0:00:00.85,0:00:02.19,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}MUERTO {\c&H0030D0FF&}EQUIVOCADO.{\r}
+Dialogue: 0,0:00:02.49,0:00:03.16,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}Y LA FAMILIA
+Dialogue: 0,0:00:03.16,0:00:03.88,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ME DEJÓ CINCO
+Dialogue: 0,0:00:03.88,0:00:05.24,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0030D0FF&}ESTRELLAS{\r} EN {\c&H0030D0FF&}GOOGLE.{\r}
+Dialogue: 0,0:00:05.30,0:00:06.93,narr,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}Funeraria {\c&H004040FF&}Low{\r} {\c&H004040FF&}Cost.{\r}
+Dialogue: 0,0:00:07.24,0:00:08.25,narr,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}Capítulo uno:
+Dialogue: 0,0:00:08.49,0:00:09.90,narr,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}el muerto {\c&H004040FF&}equivocado.{\r}
+Dialogue: 0,0:00:10.35,0:00:11.22,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}PRIMER DÍA DE
+Dialogue: 0,0:00:11.22,0:00:13.02,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}PRÁCTICAS. DOS ATAÚDES.
+Dialogue: 0,0:00:13.13,0:00:14.46,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DON {\c&H0030D0FF&}ERNESTO,{\r} NOVENTA
+Dialogue: 0,0:00:14.46,0:00:15.19,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}Y DOS AÑOS,
+Dialogue: 0,0:00:15.19,0:00:16.04,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}UN {\c&H0030D0FF&}SANTO.{\r}
+Dialogue: 0,0:00:16.23,0:00:16.84,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}Y {\c&H0030D0FF&}RAMÓN,{\r} QUE
+Dialogue: 0,0:00:16.84,0:00:17.59,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LE DEBÍA DINERO
+Dialogue: 0,0:00:17.59,0:00:18.60,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}A MEDIO {\c&H0030D0FF&}BARRIO.{\r}
+Dialogue: 0,0:00:18.69,0:00:19.49,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}Y YO...
+Dialogue: 0,0:00:19.64,0:00:20.97,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}CAMBIÉ LAS {\c&H0030D0FF&}ETIQUETAS.{\r}
+Dialogue: 0,0:00:21.24,0:00:21.93,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}EN EL FUNERAL
+Dialogue: 0,0:00:21.93,0:00:22.83,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DE {\c&H0030D0FF&}ERNESTO,{\r} TODOS
+Dialogue: 0,0:00:22.83,0:00:24.20,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LLORABAN SOBRE {\c&H0030D0FF&}RAMÓN.{\r}
+Dialogue: 0,0:00:24.42,0:00:25.38,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}EL CURA DIJO:
+Dialogue: 0,0:00:25.53,0:00:26.30,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}«NUNCA LE HIZO
+Dialogue: 0,0:00:26.30,0:00:27.31,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DAÑO A {\c&H0030D0FF&}NADIE».{\r}
+Dialogue: 0,0:00:27.49,0:00:27.94,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}Y DESDE EL
+Dialogue: 0,0:00:27.94,0:00:29.08,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FONDO ALGUIEN GRITÓ:
+Dialogue: 0,0:00:29.13,0:00:30.36,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}«¡ME DEBE {\c&H0030D0FF&}SEISCIENTOS{\r}
+Dialogue: 0,0:00:30.36,0:00:31.02,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0030D0FF&}EUROS!»{\r}
+Dialogue: 0,0:00:31.22,0:00:32.04,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AL VELATORIO DE
+Dialogue: 0,0:00:32.04,0:00:32.80,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0030D0FF&}RAMÓN{\r} SOLO FUE
+Dialogue: 0,0:00:32.80,0:00:33.59,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SU {\c&H0030D0FF&}CASERO.{\r}
+Dialogue: 0,0:00:33.80,0:00:34.49,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}MIRÓ AL POBRE
+Dialogue: 0,0:00:34.49,0:00:35.53,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0030D0FF&}ERNESTO{\r} Y DIJO:
+Dialogue: 0,0:00:35.75,0:00:36.34,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}«POR FIN TE
+Dialogue: 0,0:00:36.34,0:00:37.24,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}VEO {\c&H0030D0FF&}QUIETO».{\r}
+Dialogue: 0,0:00:37.51,0:00:38.15,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SE LO CONTÉ
+Dialogue: 0,0:00:38.15,0:00:38.74,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}A MI JEFE,
+Dialogue: 0,0:00:38.74,0:00:39.57,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TEMBLANDO.
+Dialogue: 0,0:00:39.78,0:00:40.28,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ME DIJO QUE
+Dialogue: 0,0:00:40.28,0:00:41.07,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TRANQUILO...
+Dialogue: 0,0:00:41.24,0:00:41.87,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}QUE ESO PASA
+Dialogue: 0,0:00:41.87,0:00:42.64,leo,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0030D0FF&}MUCHÍSIMO.{\r}
+Dialogue: 0,0:00:43.18,0:00:43.87,narr,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}Lo que Leo
+Dialogue: 0,0:00:43.87,0:00:44.87,narr,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}no sabía...
+Dialogue: 0,0:00:45.13,0:00:45.63,narr,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}es que su
+Dialogue: 0,0:00:45.63,0:00:46.29,narr,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}jefe lo dijo
+Dialogue: 0,0:00:46.29,0:00:47.44,narr,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}mirando el {\c&H004040FF&}cementerio{\r}
+Dialogue: 0,0:00:47.44,0:00:48.08,narr,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H004040FF&}entero.{\r}
+Dialogue: 0,0:00:48.52,0:00:49.44,narr,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}Parte dos,
+Dialogue: 0,0:00:49.68,0:00:50.59,narr,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}mañana.
+Dialogue: 1,0:00:00.00,0:00:51.20,tag,,0,0,0,,{\3c&H1010C8&}FUNERARIA LOW COST · EP. 1
