@@ -1,0 +1,772 @@
+[
+ {
+  "t0": 0.3,
+  "t1": 1.8800000000000001,
+  "words": [
+   [
+    "WARREN",
+    false
+   ],
+   [
+    "BUFFETT",
+    false
+   ],
+   [
+    "NO",
+    false
+   ],
+   [
+    "TIENE",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 1.9000000000000001,
+  "t1": 3.34,
+  "words": [
+   [
+    "FÓRMULAS",
+    false
+   ],
+   [
+    "SECRETAS.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 3.42,
+  "t1": 5.22,
+  "words": [
+   [
+    "ESCUCHA",
+    false
+   ],
+   [
+    "CÓMO",
+    false
+   ],
+   [
+    "PIENSA.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 5.3,
+  "t1": 7.199999999999999,
+  "words": [
+   [
+    "Y",
+    false
+   ],
+   [
+    "EL",
+    false
+   ],
+   [
+    "TRUCO",
+    false
+   ],
+   [
+    "AL",
+    false
+   ],
+   [
+    "INVERTIR",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 7.3,
+  "t1": 8.2,
+  "words": [
+   [
+    "ES",
+    false
+   ],
+   [
+    "SIMPLEMENTE",
+    false
+   ],
+   [
+    "SENTARTE",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 8.2,
+  "t1": 9.899999999999999,
+  "words": [
+   [
+    "Y",
+    false
+   ],
+   [
+    "VER",
+    false
+   ],
+   [
+    "PASAR",
+    false
+   ],
+   [
+    "LANZAMIENTOS,",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 10.0,
+  "t1": 11.3,
+  "words": [
+   [
+    "Y",
+    false
+   ],
+   [
+    "ESPERAR",
+    false
+   ],
+   [
+    "EL",
+    false
+   ],
+   [
+    "QUE",
+    false
+   ],
+   [
+    "CAE",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 11.3,
+  "t1": 12.149999999999999,
+  "words": [
+   [
+    "EN",
+    false
+   ],
+   [
+    "TU",
+    false
+   ],
+   [
+    "PUNTO",
+    true
+   ],
+   [
+    "DULCE.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 12.2,
+  "t1": 13.149999999999999,
+  "words": [
+   [
+    "Y",
+    false
+   ],
+   [
+    "SI",
+    false
+   ],
+   [
+    "LA",
+    false
+   ],
+   [
+    "GENTE",
+    false
+   ],
+   [
+    "GRITA",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 13.2,
+  "t1": 14.100000000000001,
+  "words": [
+   [
+    "«¡BATEA,",
+    false
+   ],
+   [
+    "INÚTIL!»,",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 14.2,
+  "t1": 15.399999999999999,
+  "words": [
+   [
+    "IGNÓRALOS.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 15.5,
+  "t1": 17.1,
+  "words": [
+   [
+    "YO",
+    false
+   ],
+   [
+    "SÉ",
+    false
+   ],
+   [
+    "CUÁL",
+    false
+   ],
+   [
+    "ES",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 17.1,
+  "t1": 18.6,
+  "words": [
+   [
+    "MI",
+    false
+   ],
+   [
+    "CÍRCULO",
+    true
+   ],
+   [
+    "DE",
+    false
+   ],
+   [
+    "COMPETENCIA.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 18.7,
+  "t1": 19.7,
+  "words": [
+   [
+    "ME",
+    false
+   ],
+   [
+    "QUEDO",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 19.7,
+  "t1": 21.1,
+  "words": [
+   [
+    "DENTRO",
+    false
+   ],
+   [
+    "DE",
+    false
+   ],
+   [
+    "ESE",
+    false
+   ],
+   [
+    "CÍRCULO.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 21.14,
+  "t1": 22.560000000000002,
+  "words": [
+   [
+    "EN",
+    false
+   ],
+   [
+    "MIL",
+    false
+   ],
+   [
+    "NOVECIENTOS",
+    false
+   ],
+   [
+    "NOVENTA",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 22.580000000000002,
+  "t1": 23.12,
+  "words": [
+   [
+    "Y",
+    false
+   ],
+   [
+    "UNO,",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 23.14,
+  "t1": 24.960000000000004,
+  "words": [
+   [
+    "CUANDO",
+    false
+   ],
+   [
+    "PRESIDIÓ",
+    false
+   ],
+   [
+    "SALOMON",
+    true
+   ],
+   [
+    "BROTHERS",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 24.980000000000004,
+  "t1": 26.12,
+  "words": [
+   [
+    "EN",
+    false
+   ],
+   [
+    "PLENA",
+    false
+   ],
+   [
+    "CRISIS,",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 26.14,
+  "t1": 26.860000000000003,
+  "words": [
+   [
+    "ADVIRTIÓ:",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 26.8,
+  "t1": 28.2,
+  "words": [
+   [
+    "PIERDE",
+    false
+   ],
+   [
+    "DINERO",
+    true
+   ],
+   [
+    "PARA",
+    false
+   ],
+   [
+    "LA",
+    false
+   ],
+   [
+    "EMPRESA,",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 28.3,
+  "t1": 29.2,
+  "words": [
+   [
+    "Y",
+    false
+   ],
+   [
+    "SERÉ",
+    false
+   ],
+   [
+    "COMPRENSIVO.",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 29.3,
+  "t1": 30.3,
+  "words": [
+   [
+    "PIERDE",
+    false
+   ],
+   [
+    "UN",
+    false
+   ],
+   [
+    "ÁPICE",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 30.400000000000002,
+  "t1": 32.0,
+  "words": [
+   [
+    "DE",
+    false
+   ],
+   [
+    "REPUTACIÓN",
+    true
+   ],
+   [
+    "PARA",
+    false
+   ],
+   [
+    "LA",
+    false
+   ],
+   [
+    "EMPRESA,",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 32.1,
+  "t1": 33.9,
+  "words": [
+   [
+    "Y",
+    false
+   ],
+   [
+    "SERÉ",
+    false
+   ],
+   [
+    "IMPLACABLE.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 34.14,
+  "t1": 35.24,
+  "words": [
+   [
+    "Y",
+    false
+   ],
+   [
+    "SU",
+    false
+   ],
+   [
+    "CONSEJO",
+    false
+   ],
+   [
+    "PARA",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 35.260000000000005,
+  "t1": 36.18,
+  "words": [
+   [
+    "LA",
+    false
+   ],
+   [
+    "VIDA:",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 36.5,
+  "t1": 38.3,
+  "words": [
+   [
+    "LO",
+    false
+   ],
+   [
+    "IMPORTANTE",
+    false
+   ],
+   [
+    "ES",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 38.3,
+  "t1": 39.4,
+  "words": [
+   [
+    "BUSCAR",
+    false
+   ],
+   [
+    "EL",
+    false
+   ],
+   [
+    "TRABAJO",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 39.4,
+  "t1": 41.4,
+  "words": [
+   [
+    "QUE",
+    false
+   ],
+   [
+    "ACEPTARÍAS",
+    false
+   ],
+   [
+    "SI",
+    false
+   ],
+   [
+    "NO",
+    false
+   ],
+   [
+    "NECESITARAS",
+    false
+   ],
+   [
+    "TRABAJAR.",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 41.5,
+  "t1": 42.6,
+  "words": [
+   [
+    "LLEVO",
+    false
+   ],
+   [
+    "MÁS",
+    false
+   ],
+   [
+    "DE",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 42.6,
+  "t1": 44.8,
+  "words": [
+   [
+    "60",
+    true
+   ],
+   [
+    "AÑOS",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 44.8,
+  "t1": 46.699999999999996,
+  "words": [
+   [
+    "YENDO",
+    false
+   ],
+   [
+    "A",
+    false
+   ],
+   [
+    "TRABAJAR",
+    false
+   ],
+   [
+    "BAILANDO",
+    false
+   ],
+   [
+    "CLAQUÉ,",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 46.699999999999996,
+  "t1": 48.3,
+  "words": [
+   [
+    "SOLO",
+    false
+   ],
+   [
+    "PORQUE",
+    false
+   ],
+   [
+    "HAGO",
+    false
+   ],
+   [
+    "LO",
+    false
+   ],
+   [
+    "QUE",
+    false
+   ],
+   [
+    "AMO.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 48.9,
+  "t1": 50.0,
+  "words": [
+   [
+    "Y",
+    false
+   ],
+   [
+    "ME",
+    false
+   ],
+   [
+    "SIENTO",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 50.099999999999994,
+  "t1": 51.599999999999994,
+  "words": [
+   [
+    "MUY,",
+    false
+   ],
+   [
+    "MUY",
+    false
+   ],
+   [
+    "AFORTUNADO.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 51.839999999999996,
+  "t1": 53.17999999999999,
+  "words": [
+   [
+    "EMPIEZA",
+    false
+   ],
+   [
+    "HOY.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 53.199999999999996,
+  "t1": 54.279999999999994,
+  "words": [
+   [
+    "TU",
+    false
+   ],
+   [
+    "YO",
+    false
+   ],
+   [
+    "DEL",
+    false
+   ],
+   [
+    "FUTURO",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 54.31999999999999,
+  "t1": 55.63999999999999,
+  "words": [
+   [
+    "TE",
+    false
+   ],
+   [
+    "LO",
+    false
+   ],
+   [
+    "AGRADECERÁ.",
+    false
+   ]
+  ]
+ }
+]
