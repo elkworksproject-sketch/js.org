@@ -55,11 +55,11 @@ A los 11 años compró sus primeras acciones. ¿Y tú? 📈
 La historia real de cómo Warren Buffett empezó pronto, ahorró, invirtió en sí mismo y apostó por los fondos indexados de bajo coste. No hace falta ser un genio: hace falta empezar, ser constante y no pagar de más.
 ¿Cuándo empiezas tú? Te leo 👇
 #warrenbuffett #inversion #finanzaspersonales #fondosindexados #ahorro #dinero #mentalidad #emprendimiento
-Créditos: imágenes de archivo y Wikimedia Commons (dominio público; fotos de Mark Hirschey CC BY-SA 2.0 y Jon Carrasco CC BY-SA 4.0 si se usan en tu versión); vídeo: The White House (dominio público). Voz generada con IA. Contenido informativo y educativo, no es asesoramiento financiero. Invertir conlleva riesgo de pérdida.
+Créditos: imágenes de archivo y Wikimedia Commons (dominio público). Fotos de Mark Hirschey (CC BY-SA 2.0) y de Jon Carrasco (CC BY-SA 4.0); vídeo: The White House (dominio público). Voz generada con IA. Contenido informativo y educativo, no es asesoramiento financiero. Invertir conlleva riesgo de pérdida.
 
 ## Description (EN)
 At 11 he bought his first stocks. What about you? 📈
 The real story of how Warren Buffett started early, saved, invested in himself and backed low-cost index funds. You don't need to be a genius: you need to start, stay consistent and not overpay.
 When do you start? Tell me below 👇
 #warrenbuffett #investing #personalfinance #indexfunds #saving #money #mindset #entrepreneur
-Credits: archive images and Wikimedia Commons (public domain); video: The White House (public domain). AI-generated voice. Informational and educational content, not financial advice. Investing involves risk of loss.
+Credits: archive images and Wikimedia Commons (public domain). Photos by Mark Hirschey (CC BY-SA 2.0) and Jon Carrasco (CC BY-SA 4.0). Video: The White House (public domain). AI-generated voice. Informational and educational content, not financial advice. Investing involves risk of loss.
