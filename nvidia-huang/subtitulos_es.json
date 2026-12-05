@@ -1,0 +1,1136 @@
+[
+ {
+  "t0": 0.325,
+  "t1": 1.225,
+  "words": [
+   [
+    "NO",
+    false
+   ],
+   [
+    "ESTUVE",
+    false
+   ],
+   [
+    "A",
+    false
+   ],
+   [
+    "LA",
+    false
+   ],
+   [
+    "ALTURA",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 1.225,
+  "t1": 2.225,
+  "words": [
+   [
+    "DE",
+    false
+   ],
+   [
+    "LO",
+    false
+   ],
+   [
+    "QUE",
+    false
+   ],
+   [
+    "SE",
+    false
+   ],
+   [
+    "ESPERA",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 2.225,
+  "t1": 3.125,
+  "words": [
+   [
+    "DE",
+    false
+   ],
+   [
+    "TODOS",
+    false
+   ],
+   [
+    "EN",
+    false
+   ],
+   [
+    "NVIDIA.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 3.525,
+  "t1": 5.505000000000001,
+  "words": [
+   [
+    "JENSEN",
+    false
+   ],
+   [
+    "HUANG",
+    false
+   ],
+   [
+    "FUNDÓ",
+    true
+   ],
+   [
+    "NVIDIA",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 5.525,
+  "t1": 6.385,
+  "words": [
+   [
+    "Y",
+    false
+   ],
+   [
+    "LA",
+    false
+   ],
+   [
+    "CONVIRTIÓ",
+    false
+   ],
+   [
+    "EN",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 6.404999999999999,
+  "t1": 7.425000000000001,
+  "words": [
+   [
+    "UNA",
+    false
+   ],
+   [
+    "DE",
+    false
+   ],
+   [
+    "LAS",
+    false
+   ],
+   [
+    "EMPRESAS",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 7.445,
+  "t1": 9.084999999999999,
+  "words": [
+   [
+    "MÁS",
+    false
+   ],
+   [
+    "VALIOSAS",
+    false
+   ],
+   [
+    "DEL",
+    false
+   ],
+   [
+    "MUNDO.",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 9.205,
+  "t1": 10.385,
+  "words": [
+   [
+    "PERO",
+    false
+   ],
+   [
+    "ESTE",
+    false
+   ],
+   [
+    "OTOÑO,",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 10.405,
+  "t1": 11.265,
+  "words": [
+   [
+    "SU",
+    false
+   ],
+   [
+    "VIDA",
+    false
+   ],
+   [
+    "DIO",
+    false
+   ],
+   [
+    "UN",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 11.285,
+  "t1": 12.045,
+  "words": [
+   [
+    "VUELCO.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 12.315,
+  "t1": 13.334999999999999,
+  "words": [
+   [
+    "EL",
+    false
+   ],
+   [
+    "OCHO",
+    false
+   ],
+   [
+    "DE",
+    false
+   ],
+   [
+    "NOVIEMBRE",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 13.354999999999999,
+  "t1": 14.775,
+  "words": [
+   [
+    "ADMITIÓ",
+    false
+   ],
+   [
+    "ANTE",
+    false
+   ],
+   [
+    "SUS",
+    false
+   ],
+   [
+    "EMPLEADOS",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 14.795,
+  "t1": 15.855000000000002,
+  "words": [
+   [
+    "QUE",
+    false
+   ],
+   [
+    "HABÍA",
+    false
+   ],
+   [
+    "SIDO",
+    false
+   ],
+   [
+    "INFIEL",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 15.875000000000002,
+  "t1": 16.875000000000004,
+  "words": [
+   [
+    "A",
+    false
+   ],
+   [
+    "SU",
+    false
+   ],
+   [
+    "ESPOSA.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 16.955,
+  "t1": 17.974999999999998,
+  "words": [
+   [
+    "Y",
+    false
+   ],
+   [
+    "LA",
+    false
+   ],
+   [
+    "POLÉMICA",
+    false
+   ],
+   [
+    "SE",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 17.994999999999997,
+  "t1": 19.095000000000002,
+  "words": [
+   [
+    "MEZCLÓ",
+    false
+   ],
+   [
+    "CON",
+    false
+   ],
+   [
+    "SOSPECHAS",
+    false
+   ],
+   [
+    "DE",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 19.115000000000002,
+  "t1": 20.175,
+  "words": [
+   [
+    "ESPIONAJE",
+    true
+   ],
+   [
+    "CHINO,",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 20.195,
+  "t1": 21.395,
+  "words": [
+   [
+    "QUE",
+    false
+   ],
+   [
+    "CHINA",
+    false
+   ],
+   [
+    "NIEGA.",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 21.665000000000003,
+  "t1": 22.884999999999998,
+  "words": [
+   [
+    "CUATRO",
+    false
+   ],
+   [
+    "DÍAS",
+    false
+   ],
+   [
+    "DESPUÉS,",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 22.904999999999998,
+  "t1": 24.905,
+  "words": [
+   [
+    "DIMITIÓ",
+    true
+   ],
+   [
+    "COMO",
+    false
+   ],
+   [
+    "CONSEJERO",
+    false
+   ],
+   [
+    "DELEGADO.",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 25.185,
+  "t1": 26.485,
+  "words": [
+   [
+    "NVIDIA",
+    true
+   ],
+   [
+    "YA",
+    false
+   ],
+   [
+    "HABÍA",
+    false
+   ],
+   [
+    "PERDIDO",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 26.505,
+  "t1": 27.485,
+  "words": [
+   [
+    "EN",
+    false
+   ],
+   [
+    "BOLSA",
+    false
+   ],
+   [
+    "CERCA",
+    false
+   ],
+   [
+    "DE",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 27.505,
+  "t1": 28.485,
+  "words": [
+   [
+    "UN",
+    false
+   ],
+   [
+    "BILLÓN",
+    true
+   ],
+   [
+    "Y",
+    false
+   ],
+   [
+    "MEDIO",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 28.505,
+  "t1": 29.305,
+  "words": [
+   [
+    "DE",
+    false
+   ],
+   [
+    "DÓLARES.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 29.635,
+  "t1": 30.575000000000003,
+  "words": [
+   [
+    "PERO",
+    false
+   ],
+   [
+    "ONCE",
+    false
+   ],
+   [
+    "DÍAS",
+    false
+   ],
+   [
+    "MÁS",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 30.595000000000002,
+  "t1": 31.935000000000002,
+  "words": [
+   [
+    "TARDE,",
+    false
+   ],
+   [
+    "EL",
+    false
+   ],
+   [
+    "CONSEJO",
+    false
+   ],
+   [
+    "LO",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 31.955000000000002,
+  "t1": 33.755,
+  "words": [
+   [
+    "READMITIÓ",
+    true
+   ],
+   [
+    "POR",
+    false
+   ],
+   [
+    "UNANIMIDAD.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 33.875,
+  "t1": 35.695,
+  "words": [
+   [
+    "SEGÚN",
+    false
+   ],
+   [
+    "LA",
+    false
+   ],
+   [
+    "CADENA",
+    false
+   ],
+   [
+    "CNBC,",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 35.715,
+  "t1": 37.055,
+  "words": [
+   [
+    "LOS",
+    false
+   ],
+   [
+    "EMPLEADOS",
+    false
+   ],
+   [
+    "LO",
+    false
+   ],
+   [
+    "RECIBIERON",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 37.075,
+  "t1": 38.17499999999999,
+  "words": [
+   [
+    "CON",
+    false
+   ],
+   [
+    "UNA",
+    false
+   ],
+   [
+    "OVACIÓN",
+    true
+   ],
+   [
+    "EN",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 38.19499999999999,
+  "t1": 39.53499999999999,
+  "words": [
+   [
+    "PIE.",
+    false
+   ],
+   [
+    "Y",
+    false
+   ],
+   [
+    "LAS",
+    false
+   ],
+   [
+    "ACCIONES",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 39.55499999999999,
+  "t1": 40.415,
+  "words": [
+   [
+    "SUBIERON",
+    false
+   ],
+   [
+    "MÁS",
+    false
+   ],
+   [
+    "DE",
+    false
+   ],
+   [
+    "UN",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 40.435,
+  "t1": 41.61499999999999,
+  "words": [
+   [
+    "TREINTA",
+    true
+   ],
+   [
+    "POR",
+    false
+   ],
+   [
+    "CIENTO",
+    false
+   ],
+   [
+    "EN",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 41.63499999999999,
+  "t1": 42.75499999999999,
+  "words": [
+   [
+    "UN",
+    false
+   ],
+   [
+    "SOLO",
+    false
+   ],
+   [
+    "DÍA.",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 43.065,
+  "t1": 44.285000000000004,
+  "words": [
+   [
+    "EL",
+    false
+   ],
+   [
+    "TRES",
+    false
+   ],
+   [
+    "DE",
+    false
+   ],
+   [
+    "DICIEMBRE,",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 44.30500000000001,
+  "t1": 45.044999999999995,
+  "words": [
+   [
+    "ANTE",
+    false
+   ],
+   [
+    "EL",
+    false
+   ],
+   [
+    "SENADO",
+    true
+   ],
+   [
+    "DE",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 45.065,
+  "t1": 46.08499999999999,
+  "words": [
+   [
+    "ESTADOS",
+    false
+   ],
+   [
+    "UNIDOS,",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 46.10499999999999,
+  "t1": 47.26499999999999,
+  "words": [
+   [
+    "PIDIÓ",
+    false
+   ],
+   [
+    "PERDÓN.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 47.775,
+  "t1": 48.87499999999999,
+  "words": [
+   [
+    "COMETÍ",
+    false
+   ],
+   [
+    "GRAVES",
+    false
+   ],
+   [
+    "ERRORES",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 48.87499999999999,
+  "t1": 50.175,
+  "words": [
+   [
+    "EN",
+    false
+   ],
+   [
+    "MI",
+    false
+   ],
+   [
+    "VIDA",
+    false
+   ],
+   [
+    "PERSONAL.",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 52.175,
+  "t1": 53.074999999999996,
+  "words": [
+   [
+    "FUI",
+    false
+   ],
+   [
+    "INFIEL",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 53.074999999999996,
+  "t1": 53.974999999999994,
+  "words": [
+   [
+    "A",
+    false
+   ],
+   [
+    "MI",
+    false
+   ],
+   [
+    "ESPOSA.",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 54.625,
+  "t1": 55.525,
+  "words": [
+   [
+    "NO",
+    false
+   ],
+   [
+    "ESTUVE",
+    false
+   ],
+   [
+    "A",
+    false
+   ],
+   [
+    "LA",
+    false
+   ],
+   [
+    "ALTURA",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 55.525,
+  "t1": 56.525,
+  "words": [
+   [
+    "DE",
+    false
+   ],
+   [
+    "LO",
+    false
+   ],
+   [
+    "QUE",
+    false
+   ],
+   [
+    "SE",
+    false
+   ],
+   [
+    "ESPERA",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 56.525,
+  "t1": 57.425,
+  "words": [
+   [
+    "DE",
+    false
+   ],
+   [
+    "TODOS",
+    false
+   ],
+   [
+    "EN",
+    false
+   ],
+   [
+    "NVIDIA.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 58.224999999999994,
+  "t1": 59.625,
+  "words": [
+   [
+    "ASUMO",
+    false
+   ],
+   [
+    "TODA",
+    false
+   ],
+   [
+    "LA",
+    false
+   ],
+   [
+    "RESPONSABILIDAD",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 59.625,
+  "t1": 60.425,
+  "words": [
+   [
+    "DE",
+    false
+   ],
+   [
+    "ESTOS",
+    false
+   ],
+   [
+    "ERRORES",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 60.425,
+  "t1": 61.625,
+  "words": [
+   [
+    "Y",
+    false
+   ],
+   [
+    "LO",
+    false
+   ],
+   [
+    "SIENTO",
+    false
+   ],
+   [
+    "PROFUNDAMENTE.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 61.935,
+  "t1": 62.995,
+  "words": [
+   [
+    "LOS",
+    false
+   ],
+   [
+    "SENADORES",
+    false
+   ],
+   [
+    "NO",
+    false
+   ],
+   [
+    "SE",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 63.015,
+  "t1": 64.33500000000001,
+  "words": [
+   [
+    "LO",
+    false
+   ],
+   [
+    "PUSIERON",
+    false
+   ],
+   [
+    "FÁCIL.",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 64.925,
+  "t1": 67.625,
+  "words": [
+   [
+    "EL",
+    false
+   ],
+   [
+    "ÉXITO",
+    true
+   ],
+   [
+    "NO",
+    false
+   ],
+   [
+    "TE",
+    false
+   ],
+   [
+    "HACE",
+    false
+   ],
+   [
+    "INMUNE",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 67.625,
+  "t1": 68.825,
+  "words": [
+   [
+    "A",
+    false
+   ],
+   [
+    "LA",
+    false
+   ],
+   [
+    "RESPONSABILIDAD.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 69.11500000000001,
+  "t1": 70.915,
+  "words": [
+   [
+    "LA",
+    false
+   ],
+   [
+    "INVESTIGACIÓN",
+    true
+   ],
+   [
+    "SIGUE",
+    false
+   ],
+   [
+    "ABIERTA.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 71.19500000000001,
+  "t1": 73.495,
+  "words": [
+   [
+    "¿MERECE",
+    false
+   ],
+   [
+    "UNA",
+    false
+   ],
+   [
+    "SEGUNDA",
+    false
+   ],
+   [
+    "OPORTUNIDAD?",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 73.515,
+  "t1": 75.055,
+  "words": [
+   [
+    "TÚ,",
+    false
+   ],
+   [
+    "¿QUÉ",
+    false
+   ],
+   [
+    "OPINAS?",
+    false
+   ]
+  ]
+ }
+]
