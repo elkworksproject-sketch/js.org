@@ -1,0 +1,422 @@
+[
+ {
+  "t0": 0.125,
+  "t1": 2.625,
+  "words": [
+   [
+    "«APPLE",
+    false
+   ],
+   [
+    "SE",
+    false
+   ],
+   [
+    "HA",
+    false
+   ],
+   [
+    "VUELTO",
+    false
+   ],
+   [
+    "IRRELEVANTE»",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 2.865,
+  "t1": 4.525,
+  "words": [
+   [
+    "OTRO",
+    false
+   ],
+   [
+    "DECÍA:",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 4.525,
+  "t1": 6.625,
+  "words": [
+   [
+    "«APPLE",
+    false
+   ],
+   [
+    "NO",
+    false
+   ],
+   [
+    "SABE",
+    false
+   ],
+   [
+    "EJECUTAR",
+    true
+   ],
+   [
+    "NADA»",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 6.975,
+  "t1": 8.635,
+  "words": [
+   [
+    "STEVE",
+    false
+   ],
+   [
+    "JOBS",
+    true
+   ],
+   [
+    "COFUNDÓ",
+    true
+   ],
+   [
+    "APPLE",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 8.655,
+  "t1": 10.035,
+  "words": [
+   [
+    "EN",
+    false
+   ],
+   [
+    "MIL",
+    false
+   ],
+   [
+    "NOVECIENTOS",
+    false
+   ],
+   [
+    "SETENTA",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 10.055,
+  "t1": 11.115,
+  "words": [
+   [
+    "Y",
+    false
+   ],
+   [
+    "SEIS.",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 11.135,
+  "t1": 12.315000000000001,
+  "words": [
+   [
+    "EN",
+    false
+   ],
+   [
+    "MIL",
+    false
+   ],
+   [
+    "NOVECIENTOS",
+    false
+   ],
+   [
+    "OCHENTA",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 12.335,
+  "t1": 13.355,
+  "words": [
+   [
+    "Y",
+    false
+   ],
+   [
+    "CINCO",
+    false
+   ],
+   [
+    "TUVO",
+    false
+   ],
+   [
+    "QUE",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 13.375,
+  "t1": 15.235,
+  "words": [
+   [
+    "DEJAR",
+    true
+   ],
+   [
+    "SU",
+    false
+   ],
+   [
+    "PROPIA",
+    false
+   ],
+   [
+    "EMPRESA.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 15.254999999999999,
+  "t1": 16.235,
+  "words": [
+   [
+    "Y",
+    false
+   ],
+   [
+    "EN",
+    false
+   ],
+   [
+    "MIL",
+    false
+   ],
+   [
+    "NOVECIENTOS",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 16.255,
+  "t1": 17.995,
+  "words": [
+   [
+    "NOVENTA",
+    false
+   ],
+   [
+    "Y",
+    false
+   ],
+   [
+    "SIETE",
+    false
+   ],
+   [
+    "VOLVIÓ,",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 18.015,
+  "t1": 19.195,
+  "words": [
+   [
+    "CON",
+    false
+   ],
+   [
+    "APPLE",
+    true
+   ],
+   [
+    "EN",
+    false
+   ],
+   [
+    "PLENA",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 19.215,
+  "t1": 20.095000000000002,
+  "words": [
+   [
+    "CRISIS.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 20.525,
+  "t1": 22.425,
+  "words": [
+   [
+    "A",
+    false
+   ],
+   [
+    "VECES",
+    false
+   ],
+   [
+    "CREEN",
+    false
+   ],
+   [
+    "QUE",
+    false
+   ],
+   [
+    "ESTÁN",
+    false
+   ],
+   [
+    "LOCOS,",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 23.525,
+  "t1": 25.325,
+  "words": [
+   [
+    "PERO",
+    false
+   ],
+   [
+    "EN",
+    false
+   ],
+   [
+    "ESA",
+    false
+   ],
+   [
+    "LOCURA",
+    false
+   ],
+   [
+    "VEMOS",
+    false
+   ],
+   [
+    "GENIO,",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 25.825,
+  "t1": 27.625,
+  "words": [
+   [
+    "Y",
+    false
+   ],
+   [
+    "PARA",
+    false
+   ],
+   [
+    "ELLOS",
+    false
+   ],
+   [
+    "HACEMOS",
+    false
+   ],
+   [
+    "HERRAMIENTAS.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 28.062,
+  "t1": 28.895000000000003,
+  "words": [
+   [
+    "NO",
+    false
+   ],
+   [
+    "ESPERES",
+    false
+   ],
+   [
+    "A",
+    false
+   ],
+   [
+    "QUE",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 28.915000000000003,
+  "t1": 29.795,
+  "words": [
+   [
+    "TE",
+    false
+   ],
+   [
+    "CREAN.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 29.874999999999996,
+  "t1": 30.735,
+  "words": [
+   [
+    "¿QUÉ",
+    false
+   ],
+   [
+    "VAS",
+    false
+   ],
+   [
+    "A",
+    false
+   ],
+   [
+    "EMPEZAR",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 30.755,
+  "t1": 31.354999999999997,
+  "words": [
+   [
+    "HOY?",
+    true
+   ]
+  ]
+ }
+]
