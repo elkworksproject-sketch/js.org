@@ -1,0 +1,1140 @@
+[
+ {
+  "t0": 0.325,
+  "t1": 1.025,
+  "words": [
+   [
+    "ME",
+    false
+   ],
+   [
+    "DIERON",
+    false
+   ],
+   [
+    "UN",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 1.025,
+  "t1": 2.525,
+  "words": [
+   [
+    "CERTIFICADO",
+    false
+   ],
+   [
+    "DE",
+    false
+   ],
+   [
+    "SALIDA.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 3.125,
+  "t1": 4.525,
+  "words": [
+   [
+    "CUANDO",
+    false
+   ],
+   [
+    "LO",
+    false
+   ],
+   [
+    "ABRES,",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 4.525,
+  "t1": 6.425,
+  "words": [
+   [
+    "PONE:",
+    false
+   ],
+   [
+    "ADIÓS.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 6.725,
+  "t1": 8.065,
+  "words": [
+   [
+    "BRIAN",
+    true
+   ],
+   [
+    "TRACY",
+    false
+   ],
+   [
+    "DEJÓ",
+    false
+   ],
+   [
+    "EL",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 8.084999999999999,
+  "t1": 9.725,
+  "words": [
+   [
+    "INSTITUTO",
+    true
+   ],
+   [
+    "SIN",
+    false
+   ],
+   [
+    "GRADUARSE.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 10.004999999999999,
+  "t1": 11.105,
+  "words": [
+   [
+    "SU",
+    false
+   ],
+   [
+    "PRIMER",
+    false
+   ],
+   [
+    "TRABAJO",
+    false
+   ],
+   [
+    "FUE",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 11.125,
+  "t1": 12.205,
+  "words": [
+   [
+    "LAVAR",
+    false
+   ],
+   [
+    "PLATOS",
+    true
+   ],
+   [
+    "EN",
+    false
+   ],
+   [
+    "UN",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 12.245,
+  "t1": 13.585,
+  "words": [
+   [
+    "HOTEL.",
+    false
+   ],
+   [
+    "DESPUÉS,",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 13.605,
+  "t1": 15.165,
+  "words": [
+   [
+    "COCHES.",
+    true
+   ],
+   [
+    "DESPUÉS,",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 15.205,
+  "t1": 16.085,
+  "words": [
+   [
+    "SUELOS.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 16.375,
+  "t1": 17.724999999999998,
+  "words": [
+   [
+    "NUNCA",
+    false
+   ],
+   [
+    "TENÍAMOS",
+    false
+   ],
+   [
+    "DINERO.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 17.854999999999997,
+  "t1": 19.174999999999997,
+  "words": [
+   [
+    "SOLÍA",
+    false
+   ],
+   [
+    "DECIR",
+    false
+   ],
+   [
+    "QUE",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 19.174999999999997,
+  "t1": 20.575,
+  "words": [
+   [
+    "LA",
+    false
+   ],
+   [
+    "CANCIÓN",
+    false
+   ],
+   [
+    "DE",
+    false
+   ],
+   [
+    "MI",
+    false
+   ],
+   [
+    "FAMILIA",
+    false
+   ],
+   [
+    "ERA:",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 20.674999999999997,
+  "t1": 21.974999999999998,
+  "words": [
+   [
+    "«NO",
+    false
+   ],
+   [
+    "PODEMOS",
+    false
+   ],
+   [
+    "PERMITÍRNOSLO».",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 22.224999999999998,
+  "t1": 23.075,
+  "words": [
+   [
+    "NO",
+    false
+   ],
+   [
+    "PODEMOS",
+    false
+   ],
+   [
+    "PERMITÍRNOSLO.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 23.174999999999997,
+  "t1": 23.974999999999998,
+  "words": [
+   [
+    "NO",
+    false
+   ],
+   [
+    "PODEMOS",
+    false
+   ],
+   [
+    "PERMITÍRNOSLO.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 24.055,
+  "t1": 25.875,
+  "words": [
+   [
+    "NO",
+    false
+   ],
+   [
+    "TUVE",
+    false
+   ],
+   [
+    "ROPA",
+    true
+   ],
+   [
+    "NUEVA",
+    true
+   ],
+   [
+    "EN",
+    false
+   ],
+   [
+    "DIEZ",
+    false
+   ],
+   [
+    "AÑOS.",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 26.265,
+  "t1": 27.404999999999998,
+  "words": [
+   [
+    "A",
+    false
+   ],
+   [
+    "LOS",
+    false
+   ],
+   [
+    "VEINTE",
+    false
+   ],
+   [
+    "AÑOS,",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 27.424999999999997,
+  "t1": 28.605,
+  "words": [
+   [
+    "TRAS",
+    false
+   ],
+   [
+    "AHORRAR",
+    false
+   ],
+   [
+    "TRABAJANDO",
+    false
+   ],
+   [
+    "EN",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 28.625,
+  "t1": 29.605,
+  "words": [
+   [
+    "UN",
+    false
+   ],
+   [
+    "ASERRADERO,",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 29.625,
+  "t1": 30.404999999999998,
+  "words": [
+   [
+    "SE",
+    false
+   ],
+   [
+    "FUE",
+    false
+   ],
+   [
+    "CON",
+    false
+   ],
+   [
+    "TRES",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 30.424999999999997,
+  "t1": 31.685,
+  "words": [
+   [
+    "AMIGOS",
+    false
+   ],
+   [
+    "A",
+    false
+   ],
+   [
+    "CRUZAR",
+    false
+   ],
+   [
+    "ÁFRICA",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 31.705,
+  "t1": 32.80499999999999,
+  "words": [
+   [
+    "POR",
+    false
+   ],
+   [
+    "EL",
+    false
+   ],
+   [
+    "SÁHARA.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 32.824999999999996,
+  "t1": 33.724999999999994,
+  "words": [
+   [
+    "AQUEL",
+    false
+   ],
+   [
+    "VIAJE,",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 33.745,
+  "t1": 35.364999999999995,
+  "words": [
+   [
+    "DIJO,",
+    false
+   ],
+   [
+    "CAMBIÓ",
+    true
+   ],
+   [
+    "SU",
+    false
+   ],
+   [
+    "VIDA",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 35.385,
+  "t1": 36.265,
+  "words": [
+   [
+    "ENTERA.",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 36.574999999999996,
+  "t1": 37.714999999999996,
+  "words": [
+   [
+    "CUANDO",
+    false
+   ],
+   [
+    "EMPEZÓ",
+    false
+   ],
+   [
+    "EN",
+    false
+   ],
+   [
+    "VENTAS",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 37.735,
+  "t1": 39.074999999999996,
+  "words": [
+   [
+    "Y",
+    false
+   ],
+   [
+    "NO",
+    false
+   ],
+   [
+    "CONSEGUÍA",
+    false
+   ],
+   [
+    "VENDER,",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 39.095,
+  "t1": 40.91499999999999,
+  "words": [
+   [
+    "HIZO",
+    false
+   ],
+   [
+    "ALGO",
+    false
+   ],
+   [
+    "MUY",
+    false
+   ],
+   [
+    "SENCILLO:",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 40.934999999999995,
+  "t1": 42.37499999999999,
+  "words": [
+   [
+    "PREGUNTÓ",
+    false
+   ],
+   [
+    "AL",
+    false
+   ],
+   [
+    "MEJOR",
+    true
+   ],
+   [
+    "VENDEDOR",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 42.49499999999999,
+  "t1": 43.934999999999995,
+  "words": [
+   [
+    "QUÉ",
+    false
+   ],
+   [
+    "HACÍA",
+    false
+   ],
+   [
+    "DIFERENTE.",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 44.425,
+  "t1": 45.12499999999999,
+  "words": [
+   [
+    "EMPECÉ",
+    false
+   ],
+   [
+    "TAN",
+    false
+   ],
+   [
+    "POBRE",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 45.12499999999999,
+  "t1": 46.02499999999999,
+  "words": [
+   [
+    "COMO",
+    false
+   ],
+   [
+    "SE",
+    false
+   ],
+   [
+    "PUEDE",
+    false
+   ],
+   [
+    "SER,",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 46.12499999999999,
+  "t1": 47.224999999999994,
+  "words": [
+   [
+    "BUSCANDO",
+    false
+   ],
+   [
+    "LOS",
+    false
+   ],
+   [
+    "SECRETOS",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 47.224999999999994,
+  "t1": 48.52499999999999,
+  "words": [
+   [
+    "DEL",
+    false
+   ],
+   [
+    "ÉXITO.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 49.12499999999999,
+  "t1": 49.824999999999996,
+  "words": [
+   [
+    "CON",
+    false
+   ],
+   [
+    "LOS",
+    false
+   ],
+   [
+    "AÑOS",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 49.824999999999996,
+  "t1": 51.02499999999999,
+  "words": [
+   [
+    "HE",
+    false
+   ],
+   [
+    "LEÍDO",
+    false
+   ],
+   [
+    "Y",
+    false
+   ],
+   [
+    "ESTUDIADO",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 51.02499999999999,
+  "t1": 52.324999999999996,
+  "words": [
+   [
+    "MÁS",
+    false
+   ],
+   [
+    "DE",
+    false
+   ],
+   [
+    "30.000",
+    true
+   ],
+   [
+    "HORAS",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 52.715,
+  "t1": 54.45499999999999,
+  "words": [
+   [
+    "AQUELLAS",
+    false
+   ],
+   [
+    "HORAS",
+    false
+   ],
+   [
+    "LO",
+    false
+   ],
+   [
+    "CONVIRTIERON",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 54.474999999999994,
+  "t1": 55.794999999999995,
+  "words": [
+   [
+    "EN",
+    false
+   ],
+   [
+    "UN",
+    false
+   ],
+   [
+    "REFERENTE.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 55.91499999999999,
+  "t1": 58.214999999999996,
+  "words": [
+   [
+    "FUNDÓ",
+    false
+   ],
+   [
+    "BRIAN",
+    true
+   ],
+   [
+    "TRACY",
+    false
+   ],
+   [
+    "INTERNATIONAL,",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 58.235,
+  "t1": 59.574999999999996,
+  "words": [
+   [
+    "ESCRIBIÓ",
+    false
+   ],
+   [
+    "MÁS",
+    false
+   ],
+   [
+    "DE",
+    false
+   ],
+   [
+    "OCHENTA",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 59.595,
+  "t1": 61.574999999999996,
+  "words": [
+   [
+    "LIBROS,",
+    false
+   ],
+   [
+    "ENTRE",
+    false
+   ],
+   [
+    "ELLOS",
+    false
+   ],
+   [
+    "¡TRÁGUESE",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 61.595,
+  "t1": 62.495,
+  "words": [
+   [
+    "ESE",
+    false
+   ],
+   [
+    "SAPO!,",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 62.515,
+  "t1": 63.33499999999999,
+  "words": [
+   [
+    "Y",
+    false
+   ],
+   [
+    "HABLÓ",
+    false
+   ],
+   [
+    "ANTE",
+    false
+   ],
+   [
+    "MÁS",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 63.35499999999999,
+  "t1": 64.615,
+  "words": [
+   [
+    "DE",
+    false
+   ],
+   [
+    "CINCO",
+    false
+   ],
+   [
+    "MILLONES",
+    true
+   ],
+   [
+    "DE",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 64.63499999999999,
+  "t1": 65.555,
+  "words": [
+   [
+    "PERSONAS.",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 65.82499999999999,
+  "t1": 67.085,
+  "words": [
+   [
+    "BRIAN",
+    true
+   ],
+   [
+    "TRACY",
+    false
+   ],
+   [
+    "MURIÓ",
+    true
+   ],
+   [
+    "EL",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 67.10499999999999,
+  "t1": 68.12499999999999,
+  "words": [
+   [
+    "DOCE",
+    false
+   ],
+   [
+    "DE",
+    false
+   ],
+   [
+    "NOVIEMBRE",
+    false
+   ],
+   [
+    "DE",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 68.14499999999998,
+  "t1": 69.365,
+  "words": [
+   [
+    "DOS",
+    false
+   ],
+   [
+    "MIL",
+    false
+   ],
+   [
+    "VEINTISÉIS,",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 69.38499999999999,
+  "t1": 70.12499999999999,
+  "words": [
+   [
+    "A",
+    false
+   ],
+   [
+    "LOS",
+    false
+   ],
+   [
+    "OCHENTA",
+    true
+   ],
+   [
+    "Y",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 70.14499999999998,
+  "t1": 70.905,
+  "words": [
+   [
+    "DOS",
+    false
+   ],
+   [
+    "AÑOS.",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 71.17499999999998,
+  "t1": 73.67499999999998,
+  "words": [
+   [
+    "JAMÁS",
+    false
+   ],
+   [
+    "SE",
+    false
+   ],
+   [
+    "DEN",
+    false
+   ],
+   [
+    "POR",
+    false
+   ],
+   [
+    "VENCIDOS.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 73.87499999999999,
+  "t1": 75.47499999999998,
+  "words": [
+   [
+    "JAMÁS,",
+    true
+   ],
+   [
+    "JAMÁS",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 75.47499999999998,
+  "t1": 78.07499999999999,
+  "words": [
+   [
+    "SE",
+    false
+   ],
+   [
+    "DEN",
+    false
+   ],
+   [
+    "POR",
+    false
+   ],
+   [
+    "VENCIDOS.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 78.48499999999999,
+  "t1": 80.445,
+  "words": [
+   [
+    "EMPEZÓ",
+    false
+   ],
+   [
+    "LAVANDO",
+    false
+   ],
+   [
+    "PLATOS.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 80.56499999999998,
+  "t1": 81.70499999999998,
+  "words": [
+   [
+    "¿QUÉ",
+    false
+   ],
+   [
+    "EXCUSA",
+    true
+   ],
+   [
+    "TE",
+    false
+   ],
+   [
+    "QUEDA",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 81.72499999999998,
+  "t1": 82.40499999999999,
+  "words": [
+   [
+    "A",
+    false
+   ],
+   [
+    "TI?",
+    false
+   ]
+  ]
+ }
+]

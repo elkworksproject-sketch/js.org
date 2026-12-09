@@ -1,0 +1,500 @@
+[
+ {
+  "t0": 0.125,
+  "t1": 1.125,
+  "words": [
+   [
+    "LAS",
+    false
+   ],
+   [
+    "MALAS",
+    true
+   ],
+   [
+    "NOTICIAS",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 1.125,
+  "t1": 2.225,
+  "words": [
+   [
+    "SIRVEN",
+    false
+   ],
+   [
+    "CIEN",
+    true
+   ],
+   [
+    "VECES",
+    false
+   ],
+   [
+    "MÁS",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 2.225,
+  "t1": 3.075,
+  "words": [
+   [
+    "PARA",
+    false
+   ],
+   [
+    "ACTUAR",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 3.405,
+  "t1": 4.725,
+  "words": [
+   [
+    "NO",
+    false
+   ],
+   [
+    "CANCELAS",
+    false
+   ],
+   [
+    "CITAS",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 4.725,
+  "t1": 6.325,
+  "words": [
+   [
+    "NI",
+    false
+   ],
+   [
+    "CAMBIAS",
+    false
+   ],
+   [
+    "PRIORIDADES",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 6.325,
+  "t1": 8.625,
+  "words": [
+   [
+    "POR",
+    false
+   ],
+   [
+    "BUENAS",
+    true
+   ],
+   [
+    "NOTICIAS.",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 9.175,
+  "t1": 10.715000000000002,
+  "words": [
+   [
+    "BILL",
+    false
+   ],
+   [
+    "GATES",
+    true
+   ],
+   [
+    "DEJÓ",
+    false
+   ],
+   [
+    "HARVARD",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 10.735000000000001,
+  "t1": 12.035,
+  "words": [
+   [
+    "Y",
+    false
+   ],
+   [
+    "FUNDÓ",
+    false
+   ],
+   [
+    "MICROSOFT",
+    true
+   ],
+   [
+    "EN",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 12.055,
+  "t1": 13.395000000000001,
+  "words": [
+   [
+    "MIL",
+    false
+   ],
+   [
+    "NOVECIENTOS",
+    false
+   ],
+   [
+    "SETENTA",
+    false
+   ],
+   [
+    "Y",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 13.415000000000001,
+  "t1": 14.595000000000002,
+  "words": [
+   [
+    "CINCO,",
+    false
+   ],
+   [
+    "JUNTO",
+    false
+   ],
+   [
+    "A",
+    false
+   ],
+   [
+    "PAUL",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 14.615000000000002,
+  "t1": 15.875,
+  "words": [
+   [
+    "ALLEN.",
+    true
+   ],
+   [
+    "LLEGÓ",
+    false
+   ],
+   [
+    "A",
+    false
+   ],
+   [
+    "SER",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 15.895,
+  "t1": 16.755,
+  "words": [
+   [
+    "UNO",
+    false
+   ],
+   [
+    "DE",
+    false
+   ],
+   [
+    "LOS",
+    false
+   ],
+   [
+    "HOMBRES",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 16.775,
+  "t1": 18.355,
+  "words": [
+   [
+    "MÁS",
+    false
+   ],
+   [
+    "RICOS",
+    true
+   ],
+   [
+    "DEL",
+    false
+   ],
+   [
+    "MUNDO.",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 18.605,
+  "t1": 19.545,
+  "words": [
+   [
+    "Y",
+    false
+   ],
+   [
+    "AUN",
+    false
+   ],
+   [
+    "ASÍ,",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 19.565,
+  "t1": 20.424999999999997,
+  "words": [
+   [
+    "EN",
+    false
+   ],
+   [
+    "SU",
+    false
+   ],
+   [
+    "EMPRESA",
+    false
+   ],
+   [
+    "SE",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 20.444999999999997,
+  "t1": 21.845,
+  "words": [
+   [
+    "PREGUNTABAN",
+    false
+   ],
+   [
+    "CADA",
+    false
+   ],
+   [
+    "DÍA:",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 22.044999999999998,
+  "t1": 23.064999999999998,
+  "words": [
+   [
+    "¿SERÁ",
+    false
+   ],
+   [
+    "HOY",
+    false
+   ],
+   [
+    "EL",
+    false
+   ],
+   [
+    "DÍA",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 23.084999999999997,
+  "t1": 23.905,
+  "words": [
+   [
+    "EN",
+    false
+   ],
+   [
+    "QUE",
+    false
+   ],
+   [
+    "NOS",
+    false
+   ],
+   [
+    "DEJEN",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 23.925,
+  "t1": 24.365000000000002,
+  "words": [
+   [
+    "ATRÁS?",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 24.575,
+  "t1": 26.275,
+  "words": [
+   [
+    "SI",
+    false
+   ],
+   [
+    "QUIERES",
+    false
+   ],
+   [
+    "ESTAR",
+    false
+   ],
+   [
+    "SEGURO,",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 26.275,
+  "t1": 28.674999999999997,
+  "words": [
+   [
+    "ESTE",
+    false
+   ],
+   [
+    "ES",
+    false
+   ],
+   [
+    "EL",
+    false
+   ],
+   [
+    "NEGOCIO",
+    false
+   ],
+   [
+    "EQUIVOCADO.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 29.125,
+  "t1": 30.385,
+  "words": [
+   [
+    "EL",
+    false
+   ],
+   [
+    "ÉXITO",
+    true
+   ],
+   [
+    "NO",
+    false
+   ],
+   [
+    "AVISA",
+    false
+   ]
+  ]
+ },
+ {
+  "t0": 30.405,
+  "t1": 31.404999999999998,
+  "words": [
+   [
+    "CUANDO",
+    false
+   ],
+   [
+    "SE",
+    false
+   ],
+   [
+    "ACABA.",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 31.685000000000002,
+  "t1": 32.544999999999995,
+  "words": [
+   [
+    "¿QUÉ",
+    false
+   ],
+   [
+    "VAS",
+    false
+   ],
+   [
+    "A",
+    false
+   ],
+   [
+    "CAMBIAR",
+    true
+   ]
+  ]
+ },
+ {
+  "t0": 32.565,
+  "t1": 33.48499999999999,
+  "words": [
+   [
+    "TÚ",
+    false
+   ],
+   [
+    "HOY?",
+    true
+   ]
+  ]
+ }
+]
